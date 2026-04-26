@@ -1,0 +1,99 @@
+[gd_scene load_steps=5 format=3 uid="uid://ccofxjol6ye5t"]
+
+[ext_resource type="FontFile" uid="uid://bqw3dxh77dh1s" path="res://Assets/Fonts/PixelOperator8-Bold.ttf" id="1_1adqf"]
+[ext_resource type="Script" uid="uid://dd2edhj5v8jw4" path="res://Scripts/create_game_screen.gd" id="1_avtgt"]
+[ext_resource type="FontFile" uid="uid://b2fodplx76gub" path="res://Assets/Fonts/PixelOperator8.ttf" id="2_gbx1m"]
+[ext_resource type="Script" uid="uid://bkn573gxxpbx4" path="res://Scripts/option_button.gd" id="3_26atb"]
+
+[node name="CreateGameScreen" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_avtgt")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 324.0
+offset_right = 724.0
+offset_bottom = 300.0
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_1adqf")
+theme_override_font_sizes/font_size = 24
+text = "Project menu"
+
+[node name="OptionButton" type="OptionButton" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_1adqf")
+item_count = 4
+popup/item_0/text = "Rpg"
+popup/item_0/id = 0
+popup/item_0/separator = true
+popup/item_1/text = "Shooter"
+popup/item_1/id = 1
+popup/item_1/separator = true
+popup/item_2/text = "Simulator"
+popup/item_2/id = 2
+popup/item_2/separator = true
+popup/item_3/text = "Roguelike"
+popup/item_3/id = 3
+popup/item_3/separator = true
+script = ExtResource("3_26atb")
+my_font = ExtResource("1_1adqf")
+
+[node name="EstimationLabel" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_1adqf")
+
+[node name="Button" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_1adqf")
+theme_override_font_sizes/font_size = 16
+text = "Start a new project"
+
+[node name="StartWorkButton" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_1adqf")
+theme_override_font_sizes/font_size = 16
+text = "Start working"
+
+[node name="ProgressBar" type="ProgressBar" parent="Panel/VBoxContainer"]
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_gbx1m")
+
+[node name="HireButton" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 202.0
+offset_bottom = 40.0
+theme_override_fonts/font = ExtResource("1_1adqf")
+text = "Hire Emloyee"
+
+[node name="StatsButton" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 592.0
+offset_right = 244.0
+offset_bottom = 623.0
+theme_override_fonts/font = ExtResource("1_1adqf")
+text = "Show statistics"
+
+[connection signal="pressed" from="Panel/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Panel/StatsButton" to="." method="_on_stats_button_pressed"]

@@ -1,0 +1,49 @@
+[gd_scene load_steps=3 format=3 uid="uid://khv4xu7kr250"]
+
+[ext_resource type="Script" uid="uid://c4hea5xmx6rvp" path="res://Scripts/game_over_screen.gd" id="1_p7ek6"]
+[ext_resource type="FontFile" uid="uid://bqw3dxh77dh1s" path="res://Assets/Fonts/PixelOperator8-Bold.ttf" id="2_qdhg4"]
+
+[node name="GameOverScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_p7ek6")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 640.0
+
+[node name="Title" type="Label" parent="Panel"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 48.0
+theme_override_fonts/font = ExtResource("2_qdhg4")
+theme_override_font_sizes/font_size = 32
+text = "Game over"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DescriptionLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_top = 64.0
+offset_right = 1152.0
+offset_bottom = 87.0
+theme_override_fonts/font = ExtResource("2_qdhg4")
+theme_override_font_sizes/font_size = 24
+text = "Your company went bankrupt"
+horizontal_alignment = 1
+
+[node name="TryAgainButton" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 560.0
+offset_right = 718.0
+offset_bottom = 608.0
+theme_override_fonts/font = ExtResource("2_qdhg4")
+theme_override_font_sizes/font_size = 24
+text = "Try again"

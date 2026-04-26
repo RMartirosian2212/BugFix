@@ -1,0 +1,3 @@
+res://Scenes/UI/MiniGames/MiniGame_TypingChallenge.tscn
+res://Scripts/create_game_screen.gd
+res://Scripts/candidate_card.gd

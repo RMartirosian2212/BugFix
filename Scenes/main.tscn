@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://cqnbf4b8nq443"]
+
+[ext_resource type="PackedScene" uid="uid://d2yk8u8ad7vaq" path="res://Scenes/Offices/OfficeTier1.tscn" id="1_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://b4bu66bly5g74" path="res://Scenes/Characters/Player.tscn" id="2_8gbba"]
+[ext_resource type="PackedScene" uid="uid://ccofxjol6ye5t" path="res://Scenes/UI/CreateGameScreen.tscn" id="3_8gbba"]
+[ext_resource type="PackedScene" uid="uid://mvsi0ghw3vbn" path="res://Scenes/UI/HireEmployeeScreen.tscn" id="4_jjvhh"]
+[ext_resource type="FontFile" uid="uid://bqw3dxh77dh1s" path="res://Assets/Fonts/PixelOperator8-Bold.ttf" id="5_21xkr"]
+[ext_resource type="Script" uid="uid://cg1mxpjd6or4j" path="res://Scripts/time_controller.gd" id="5_kry3j"]
+[ext_resource type="PackedScene" uid="uid://khv4xu7kr250" path="res://Scenes/UI/GameOverScreen.tscn" id="6_6bp64"]
+[ext_resource type="PackedScene" uid="uid://dmu0skh24l7q4" path="res://Scenes/UI/MiniGames/MiniGame_SymbolCatch.tscn" id="7_344ge"]
+[ext_resource type="PackedScene" uid="uid://bsdpbc50t4ftc" path="res://Scenes/UI/MiniGames/MiniGame_TypingChallenge.tscn" id="7_ynf5e"]
+[ext_resource type="PackedScene" uid="uid://baropxogqav4d" path="res://Scenes/UI/StatsScreen.tscn" id="9_hptm8"]
+[ext_resource type="PackedScene" uid="uid://00fsiw7i50ir" path="res://Scenes/UI/MiniGames/MiniGame_SequenceRepeat.tscn" id="9_jkdf5"]
+[ext_resource type="PackedScene" uid="uid://dokfuosx76ksy" path="res://Scenes/UI/EventPopup.tscn" id="10_d1ilt"]
+[ext_resource type="PackedScene" uid="uid://dolcsmhls206e" path="res://Scenes/UI/ReviewPopup.tscn" id="11_6iyac"]
+[ext_resource type="Script" uid="uid://dopo0o407ujjh" path="res://bgm.gd" id="12_fdnlq"]
+[ext_resource type="AudioStream" uid="uid://hy64q4iknvis" path="res://Assets/Audio/Music/The search.wav" id="14_hibaj"]
+[ext_resource type="AudioStream" uid="uid://bdioqhceik4ac" path="res://Assets/Audio/Music/Pix- Alien wolves.wav" id="15_pdsj5"]
+[ext_resource type="AudioStream" uid="uid://dfkes6wnv6pwd" path="res://Assets/Audio/Music/Pix - Space travel.wav" id="16_ee4r6"]
+[ext_resource type="AudioStream" uid="uid://bnmsglmbr7nx3" path="res://Assets/Audio/Music/Pix - Ocean Monsters.wav" id="17_gt3je"]
+[ext_resource type="AudioStream" uid="uid://cxds1qbkaebey" path="res://Assets/Audio/Music/Pix - 3023 Mars Wars.wav" id="18_3pmx8"]
+[ext_resource type="AudioStream" uid="uid://bknjwvy08s5pa" path="res://Assets/Audio/Music/Melancholic Walk.wav" id="19_u50mg"]
+
+[node name="Main" type="Node2D" unique_id=1116781771]
+
+[node name="OfficeTier1" parent="." unique_id=1629533596 instance=ExtResource("1_bo1nx")]
+position = Vector2(0, 0)
+
+[node name="Player" parent="." unique_id=1404693028 instance=ExtResource("2_8gbba")]
+position = Vector2(112, 128)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=668983012]
+zoom = Vector2(3, 3)
+position_smoothing_speed = 1000.0
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1778927572]
+
+[node name="CreateGameScreen" parent="UI" unique_id=676089080 instance=ExtResource("3_8gbba")]
+
+[node name="HireEmployeeScreen" parent="UI" unique_id=1948746723 instance=ExtResource("4_jjvhh")]
+
+[node name="ClockLabel" type="Label" parent="UI" unique_id=1327029298]
+offset_left = 16.0
+offset_top = 64.0
+offset_right = 56.0
+offset_bottom = 87.0
+theme_override_fonts/font = ExtResource("5_21xkr")
+theme_override_font_sizes/font_size = 16
+
+[node name="BalanceLabel" type="Label" parent="UI" unique_id=1686538823]
+offset_left = 16.0
+offset_top = 96.0
+offset_right = 254.0
+offset_bottom = 112.0
+theme_override_fonts/font = ExtResource("5_21xkr")
+text = "Balance: $10,000"
+
+[node name="GameOverScreen" parent="UI" unique_id=1428568756 instance=ExtResource("6_6bp64")]
+visible = false
+
+[node name="MiniGame_SymbolCatch" parent="UI" unique_id=1465470944 instance=ExtResource("7_344ge")]
+visible = false
+
+[node name="MiniGame_TypingChallenge" parent="UI" unique_id=1066464024 instance=ExtResource("7_ynf5e")]
+visible = false
+
+[node name="MiniGame_SequenceRepeat" parent="UI" unique_id=612299451 instance=ExtResource("9_jkdf5")]
+visible = false
+
+[node name="StatsScreen" parent="UI" unique_id=340988843 instance=ExtResource("9_hptm8")]
+
+[node name="EventPopup" parent="UI" unique_id=236519202 instance=ExtResource("10_d1ilt")]
+
+[node name="ReviewPopup" parent="UI" unique_id=825047889 instance=ExtResource("11_6iyac")]
+
+[node name="BGM" type="AudioStreamPlayer" parent="UI" unique_id=2053907912]
+script = ExtResource("12_fdnlq")
+tracks = Array[AudioStream]([ExtResource("14_hibaj"), ExtResource("15_pdsj5"), ExtResource("16_ee4r6"), ExtResource("17_gt3je"), ExtResource("18_3pmx8"), ExtResource("19_u50mg")])
+
+[node name="TimeController" type="Node" parent="." unique_id=1302631096]
+script = ExtResource("5_kry3j")

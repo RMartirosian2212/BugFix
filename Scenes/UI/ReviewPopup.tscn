@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://dolcsmhls206e"]
+
+[ext_resource type="Script" uid="uid://bwk4wx88va5aj" path="res://Scripts/review_popup.gd" id="1_yfd0v"]
+
+[node name="ReviewPopup" type="AcceptDialog"]
+oversampling_override = 1.0
+position = Vector2i(0, 36)
+size = Vector2i(300, 500)
+script = ExtResource("1_yfd0v")
+
+[node name="Content" type="RichTextLabel" parent="."]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 292.0
+offset_bottom = 451.0

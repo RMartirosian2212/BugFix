@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://dokfuosx76ksy"]
+
+[ext_resource type="Script" uid="uid://dxd1l8bhofj16" path="res://Scripts/event_popup.gd" id="1_itf5m"]
+[ext_resource type="FontFile" uid="uid://b2fodplx76gub" path="res://Assets/Fonts/PixelOperator8.ttf" id="3_tmk70"]
+
+[node name="EventPopup" type="AcceptDialog"]
+process_mode = 2
+script = ExtResource("1_itf5m")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BodyLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_tmk70")

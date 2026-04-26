@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bknjwvy08s5pa"
+path="res://.godot/imported/Melancholic Walk.wav-369d05ea4b0a9b993d60f16324d49a01.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Music/Melancholic Walk.wav"
+dest_files=["res://.godot/imported/Melancholic Walk.wav-369d05ea4b0a9b993d60f16324d49a01.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

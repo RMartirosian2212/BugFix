@@ -1,0 +1,37 @@
+[gd_scene load_steps=4 format=3 uid="uid://baropxogqav4d"]
+
+[ext_resource type="Script" uid="uid://d02e233gr4i0f" path="res://Scripts/stats_screen.gd" id="1_d2c0h"]
+[ext_resource type="FontFile" uid="uid://bqw3dxh77dh1s" path="res://Assets/Fonts/PixelOperator8-Bold.ttf" id="2_7adau"]
+[ext_resource type="Script" uid="uid://doma6pnnx8e76" path="res://Scripts/budget_graph.gd" id="3_7adau"]
+
+[node name="StatsScreen" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_d2c0h")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 656.0
+
+[node name="CloseButton" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 96.0
+offset_bottom = 48.0
+theme_override_fonts/font = ExtResource("2_7adau")
+text = "<-"
+
+[node name="BudgetGraph" type="Control" parent="Panel"]
+layout_mode = 1
+anchor_left = 0.111
+anchor_top = 0.146
+anchor_right = 0.889
+anchor_bottom = 0.927
+offset_left = 0.127991
+offset_top = 0.223991
+offset_right = -0.128052
+offset_bottom = -0.112061
+script = ExtResource("3_7adau")

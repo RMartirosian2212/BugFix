@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://00fsiw7i50ir"]
+
+[ext_resource type="Script" uid="uid://dbj28mbfe0hp2" path="res://mini_game_sequence_repeat.gd" id="1_p1uss"]
+[ext_resource type="AudioStream" uid="uid://dk4mxu5lfntdj" path="res://Assets/Audio/SFX/Keyboard/keypress-032.wav" id="2_byiug"]
+[ext_resource type="FontFile" uid="uid://bqw3dxh77dh1s" path="res://Assets/Fonts/PixelOperator8-Bold.ttf" id="2_v3pe3"]
+[ext_resource type="AudioStream" uid="uid://c2x4edbch3ec0" path="res://Assets/Audio/SFX/Keyboard/keypress-031.wav" id="3_3hy6w"]
+[ext_resource type="AudioStream" uid="uid://blwjqsub1581k" path="res://Assets/Audio/SFX/Keyboard/keypress-030.wav" id="4_fq5rs"]
+[ext_resource type="AudioStream" uid="uid://dqqt4mm42tgrf" path="res://Assets/Audio/SFX/Keyboard/keypress-028.wav" id="5_h80ly"]
+[ext_resource type="AudioStream" uid="uid://bis7xg7fvwvf4" path="res://Assets/Audio/SFX/Keyboard/keypress-029.wav" id="6_0p2mg"]
+[ext_resource type="AudioStream" uid="uid://dku4j3xxs1w88" path="res://Assets/Audio/SFX/Keyboard/keypress-027.wav" id="7_h56yp"]
+[ext_resource type="AudioStream" uid="uid://nan1u47ks5bn" path="res://Assets/Audio/SFX/Keyboard/keypress-026.wav" id="8_bsu2r"]
+[ext_resource type="AudioStream" uid="uid://cl1wompkyoris" path="res://Assets/Audio/SFX/Keyboard/keypress-025.wav" id="9_4g5ei"]
+[ext_resource type="AudioStream" uid="uid://dc7x2xg0ua7jm" path="res://Assets/Audio/SFX/Keyboard/keypress-024.wav" id="10_2n5bg"]
+[ext_resource type="AudioStream" uid="uid://du1gmggpf4mpa" path="res://Assets/Audio/SFX/Keyboard/keypress-023.wav" id="11_wggys"]
+[ext_resource type="AudioStream" uid="uid://blugrhmujnjuw" path="res://Assets/Audio/SFX/Keyboard/keypress-022.wav" id="12_r203p"]
+[ext_resource type="AudioStream" uid="uid://chg7gi1juvr8e" path="res://Assets/Audio/SFX/Keyboard/keypress-020.wav" id="13_qq78a"]
+[ext_resource type="AudioStream" uid="uid://dtlbuud615a4h" path="res://Assets/Audio/SFX/Keyboard/keypress-019.wav" id="14_qtdw1"]
+[ext_resource type="AudioStream" uid="uid://bi4w4lmioc3i2" path="res://Assets/Audio/SFX/Keyboard/keypress-021.wav" id="15_e60r4"]
+[ext_resource type="AudioStream" uid="uid://d34mjcwyno6y1" path="res://Assets/Audio/SFX/Keyboard/keypress-018.wav" id="16_qu3iy"]
+[ext_resource type="AudioStream" uid="uid://b7npc7qlpfq10" path="res://Assets/Audio/SFX/Keyboard/keypress-017.wav" id="17_bac0n"]
+[ext_resource type="AudioStream" uid="uid://c11mejq2ldq2d" path="res://Assets/Audio/SFX/Keyboard/keypress-016.wav" id="18_50qha"]
+[ext_resource type="AudioStream" uid="uid://b1i031iuqben0" path="res://Assets/Audio/SFX/Keyboard/keypress-015.wav" id="19_n37s3"]
+[ext_resource type="AudioStream" uid="uid://4lugr0gvsjiv" path="res://Assets/Audio/SFX/Keyboard/keypress-014.wav" id="20_h3o3b"]
+[ext_resource type="AudioStream" uid="uid://1jip2ys076qg" path="res://Assets/Audio/SFX/Keyboard/keypress-013.wav" id="21_ekci5"]
+[ext_resource type="AudioStream" uid="uid://dywje3uo62r6q" path="res://Assets/Audio/SFX/Keyboard/keypress-012.wav" id="22_aogmw"]
+[ext_resource type="AudioStream" uid="uid://bk44gg4xaxshg" path="res://Assets/Audio/SFX/Keyboard/keypress-011.wav" id="23_6lvro"]
+[ext_resource type="AudioStream" uid="uid://c42lhemd2ppve" path="res://Assets/Audio/SFX/Keyboard/keypress-001.wav" id="24_3a6r2"]
+[ext_resource type="AudioStream" uid="uid://djhym3kehv7ef" path="res://Assets/Audio/SFX/Keyboard/keypress-002.wav" id="25_bwwvr"]
+[ext_resource type="AudioStream" uid="uid://bfqjuowp8jkpb" path="res://Assets/Audio/SFX/Keyboard/keypress-005.wav" id="26_ip0jj"]
+[ext_resource type="AudioStream" uid="uid://nuyo1s5i5u24" path="res://Assets/Audio/SFX/Keyboard/keypress-004.wav" id="27_e305i"]
+
+[node name="MiniGame_SequenceRepeat" type="Control" unique_id=1395820928]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_p1uss")
+key_sounds = Array[AudioStream]([ExtResource("2_byiug"), ExtResource("3_3hy6w"), ExtResource("4_fq5rs"), ExtResource("5_h80ly"), ExtResource("6_0p2mg"), ExtResource("7_h56yp"), ExtResource("8_bsu2r"), ExtResource("9_4g5ei"), ExtResource("10_2n5bg"), ExtResource("11_wggys"), ExtResource("12_r203p"), ExtResource("13_qq78a"), ExtResource("14_qtdw1"), ExtResource("15_e60r4"), ExtResource("16_qu3iy"), ExtResource("17_bac0n"), ExtResource("18_50qha"), ExtResource("19_n37s3"), ExtResource("20_h3o3b"), ExtResource("21_ekci5"), ExtResource("22_aogmw"), ExtResource("23_6lvro"), ExtResource("3_3hy6w"), ExtResource("24_3a6r2"), ExtResource("25_bwwvr"), ExtResource("26_ip0jj"), ExtResource("27_e305i")])
+
+[node name="Panel" type="Panel" parent="." unique_id=1258233794]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 640.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=564104692]
+layout_mode = 0
+offset_top = 32.0
+offset_right = 1152.0
+offset_bottom = 192.0
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="Panel/VBoxContainer" unique_id=555512181]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_v3pe3")
+text = "Repeat the sequence"
+horizontal_alignment = 1
+
+[node name="StatusLabel" type="Label" parent="Panel/VBoxContainer" unique_id=928535352]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_v3pe3")
+horizontal_alignment = 1
+
+[node name="SequenceBox" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=116624763]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+alignment = 1
+
+[node name="CompleteButton" type="Button" parent="." unique_id=351809734]
+layout_mode = 0
+offset_left = 496.0
+offset_top = 208.0
+offset_right = 656.0
+offset_bottom = 232.0
+theme_override_fonts/font = ExtResource("2_v3pe3")
+text = "Complete"
+
+[node name="PlayTimer" type="Timer" parent="." unique_id=1143916764]

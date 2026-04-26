@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://bsdpbc50t4ftc"]
+
+[ext_resource type="FontFile" uid="uid://bqw3dxh77dh1s" path="res://Assets/Fonts/PixelOperator8-Bold.ttf" id="1_8t56t"]
+[ext_resource type="Script" uid="uid://w6500obvjsc0" path="res://Scripts/mini_game_typing_challenge.gd" id="1_cw5sq"]
+[ext_resource type="AudioStream" uid="uid://d34mjcwyno6y1" path="res://Assets/Audio/SFX/Keyboard/keypress-018.wav" id="2_ykopb"]
+[ext_resource type="AudioStream" uid="uid://c42lhemd2ppve" path="res://Assets/Audio/SFX/Keyboard/keypress-001.wav" id="3_k5mtd"]
+[ext_resource type="AudioStream" uid="uid://nuyo1s5i5u24" path="res://Assets/Audio/SFX/Keyboard/keypress-004.wav" id="4_qdc8i"]
+[ext_resource type="AudioStream" uid="uid://dk4mxu5lfntdj" path="res://Assets/Audio/SFX/Keyboard/keypress-032.wav" id="5_vfbcv"]
+[ext_resource type="AudioStream" uid="uid://c2x4edbch3ec0" path="res://Assets/Audio/SFX/Keyboard/keypress-031.wav" id="6_5qktp"]
+[ext_resource type="AudioStream" uid="uid://cl1wompkyoris" path="res://Assets/Audio/SFX/Keyboard/keypress-025.wav" id="7_mtds3"]
+[ext_resource type="AudioStream" uid="uid://dqqt4mm42tgrf" path="res://Assets/Audio/SFX/Keyboard/keypress-028.wav" id="8_q2kbj"]
+[ext_resource type="AudioStream" uid="uid://dc7x2xg0ua7jm" path="res://Assets/Audio/SFX/Keyboard/keypress-024.wav" id="9_t2inw"]
+[ext_resource type="AudioStream" uid="uid://s4wet60b2eba" path="res://Assets/Audio/SFX/Keyboard/keypress-006.wav" id="10_7ow6d"]
+[ext_resource type="AudioStream" uid="uid://dywje3uo62r6q" path="res://Assets/Audio/SFX/Keyboard/keypress-012.wav" id="11_gaju0"]
+[ext_resource type="AudioStream" uid="uid://dtlbuud615a4h" path="res://Assets/Audio/SFX/Keyboard/keypress-019.wav" id="12_o3uk5"]
+[ext_resource type="AudioStream" uid="uid://c11mejq2ldq2d" path="res://Assets/Audio/SFX/Keyboard/keypress-016.wav" id="13_qpven"]
+[ext_resource type="AudioStream" uid="uid://nan1u47ks5bn" path="res://Assets/Audio/SFX/Keyboard/keypress-026.wav" id="14_3vwf8"]
+[ext_resource type="AudioStream" uid="uid://fd5nnst2l7i1" path="res://Assets/Audio/SFX/Keyboard/keypress-007.wav" id="15_7mngx"]
+
+[node name="MiniGame_TypingChallenge" type="Control" unique_id=1255320250]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_cw5sq")
+key_sounds = Array[AudioStream]([null, ExtResource("2_ykopb"), ExtResource("3_k5mtd"), ExtResource("4_qdc8i"), ExtResource("5_vfbcv"), ExtResource("6_5qktp"), ExtResource("7_mtds3"), ExtResource("8_q2kbj"), ExtResource("9_t2inw"), ExtResource("10_7ow6d"), ExtResource("11_gaju0"), ExtResource("12_o3uk5"), ExtResource("13_qpven"), ExtResource("2_ykopb"), ExtResource("14_3vwf8"), ExtResource("15_7mngx")])
+
+[node name="Panel" type="Panel" parent="." unique_id=5406914]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 640.0
+
+[node name="CenterContainer" type="CenterContainer" parent="Panel" unique_id=61124501]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 640.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/CenterContainer" unique_id=431621259]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="WordLabel" type="Label" parent="Panel/CenterContainer/VBoxContainer" unique_id=1186856682]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_8t56t")
+horizontal_alignment = 1
+
+[node name="WordBox" type="HBoxContainer" parent="Panel/CenterContainer/VBoxContainer" unique_id=585425043]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+alignment = 1
+
+[node name="StatusLabel" type="Label" parent="Panel/CenterContainer/VBoxContainer" unique_id=1400997436]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_8t56t")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CompleteButton" type="Button" parent="." unique_id=1119343367]
+visible = false
+layout_mode = 0
+offset_left = 512.0
+offset_top = 576.0
+offset_right = 644.0
+offset_bottom = 600.0
+theme_override_fonts/font = ExtResource("1_8t56t")
+text = "Complete"

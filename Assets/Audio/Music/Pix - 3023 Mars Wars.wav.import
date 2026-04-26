@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cxds1qbkaebey"
+path="res://.godot/imported/Pix - 3023 Mars Wars.wav-6be2a3ae8c6f84bd0b223f443af7bd38.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Music/Pix - 3023 Mars Wars.wav"
+dest_files=["res://.godot/imported/Pix - 3023 Mars Wars.wav-6be2a3ae8c6f84bd0b223f443af7bd38.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

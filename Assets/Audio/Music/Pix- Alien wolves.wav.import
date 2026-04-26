@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bdioqhceik4ac"
+path="res://.godot/imported/Pix- Alien wolves.wav-d22a9f0eeb38041f6424a6dc04b71d16.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Music/Pix- Alien wolves.wav"
+dest_files=["res://.godot/imported/Pix- Alien wolves.wav-d22a9f0eeb38041f6424a6dc04b71d16.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,78 @@
+[gd_scene load_steps=4 format=3 uid="uid://mvsi0ghw3vbn"]
+
+[ext_resource type="Script" uid="uid://bcbyr2i3v7whf" path="res://Scripts/hire_employee_screen.gd" id="1_bgp4q"]
+[ext_resource type="FontFile" uid="uid://bqw3dxh77dh1s" path="res://Assets/Fonts/PixelOperator8-Bold.ttf" id="2_an3ax"]
+
+[sub_resource type="Theme" id="Theme_an3ax"]
+default_font = ExtResource("2_an3ax")
+
+[node name="HireEmployeeScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_bgp4q")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 640.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 144.0
+offset_right = 672.0
+offset_bottom = 544.0
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_an3ax")
+theme_override_font_sizes/font_size = 18
+text = "Available Candidates"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 350)
+layout_mode = 2
+
+[node name="CandidateList" type="VBoxContainer" parent="Panel/VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ErrorLabel" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="Close" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 96.0
+offset_bottom = 48.0
+theme_override_fonts/font = ExtResource("2_an3ax")
+text = "<-"
+
+[node name="SeatsLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 576.0
+offset_right = 270.0
+offset_bottom = 599.0
+theme_override_fonts/font = ExtResource("2_an3ax")
+text = "Seats available: "
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 688.0
+offset_top = 144.0
+offset_right = 1024.0
+offset_bottom = 512.0
+
+[node name="YourTeam" type="Label" parent="Panel/VBoxContainer2"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_an3ax")
+text = "Your Team:"
+
+[node name="ConfirmFireDialog" type="ConfirmationDialog" parent="Panel"]
+oversampling_override = 1.0
+title = ""
+position = Vector2i(0, 36)
+size = Vector2i(300, 80)
+theme = SubResource("Theme_an3ax")

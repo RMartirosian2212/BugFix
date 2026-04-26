@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://dmu0skh24l7q4"]
+
+[ext_resource type="Script" uid="uid://bamdwiev0t65d" path="res://Scripts/mini_game_screen.gd" id="1_jw1ka"]
+[ext_resource type="AudioStream" uid="uid://fd5nnst2l7i1" path="res://Assets/Audio/SFX/Keyboard/keypress-007.wav" id="2_qtuuc"]
+[ext_resource type="FontFile" uid="uid://bqw3dxh77dh1s" path="res://Assets/Fonts/PixelOperator8-Bold.ttf" id="2_xcaar"]
+[ext_resource type="AudioStream" uid="uid://dvriyba1loiob" path="res://Assets/Audio/SFX/Keyboard/keypress-003.wav" id="3_gh3gi"]
+[ext_resource type="AudioStream" uid="uid://c42lhemd2ppve" path="res://Assets/Audio/SFX/Keyboard/keypress-001.wav" id="4_3g055"]
+[ext_resource type="AudioStream" uid="uid://d34mjcwyno6y1" path="res://Assets/Audio/SFX/Keyboard/keypress-018.wav" id="5_juh7g"]
+[ext_resource type="AudioStream" uid="uid://chg7gi1juvr8e" path="res://Assets/Audio/SFX/Keyboard/keypress-020.wav" id="6_e4vlb"]
+[ext_resource type="AudioStream" uid="uid://du1gmggpf4mpa" path="res://Assets/Audio/SFX/Keyboard/keypress-023.wav" id="7_upii2"]
+[ext_resource type="AudioStream" uid="uid://bi4w4lmioc3i2" path="res://Assets/Audio/SFX/Keyboard/keypress-021.wav" id="8_pm6un"]
+[ext_resource type="AudioStream" uid="uid://dtlbuud615a4h" path="res://Assets/Audio/SFX/Keyboard/keypress-019.wav" id="9_btbwp"]
+[ext_resource type="AudioStream" uid="uid://b7npc7qlpfq10" path="res://Assets/Audio/SFX/Keyboard/keypress-017.wav" id="10_exvuy"]
+[ext_resource type="AudioStream" uid="uid://c11mejq2ldq2d" path="res://Assets/Audio/SFX/Keyboard/keypress-016.wav" id="11_pkncq"]
+[ext_resource type="AudioStream" uid="uid://nan1u47ks5bn" path="res://Assets/Audio/SFX/Keyboard/keypress-026.wav" id="12_jvy4b"]
+[ext_resource type="AudioStream" uid="uid://1jip2ys076qg" path="res://Assets/Audio/SFX/Keyboard/keypress-013.wav" id="13_k62k8"]
+[ext_resource type="AudioStream" uid="uid://blwjqsub1581k" path="res://Assets/Audio/SFX/Keyboard/keypress-030.wav" id="14_dupgm"]
+[ext_resource type="AudioStream" uid="uid://bis7xg7fvwvf4" path="res://Assets/Audio/SFX/Keyboard/keypress-029.wav" id="15_2j1y8"]
+[ext_resource type="AudioStream" uid="uid://dku4j3xxs1w88" path="res://Assets/Audio/SFX/Keyboard/keypress-027.wav" id="16_nvuvq"]
+[ext_resource type="AudioStream" uid="uid://bfqjuowp8jkpb" path="res://Assets/Audio/SFX/Keyboard/keypress-005.wav" id="17_km4p5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jw1ka"]
+bg_color = Color(0.035971, 0.00288681, 0.00245419, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="MiniGame_SymbolCatch" type="Control" unique_id=1156928836]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_jw1ka")
+key_sounds = Array[AudioStream]([ExtResource("2_qtuuc"), ExtResource("3_gh3gi"), ExtResource("4_3g055"), ExtResource("5_juh7g"), ExtResource("6_e4vlb"), ExtResource("7_upii2"), ExtResource("8_pm6un"), ExtResource("9_btbwp"), ExtResource("10_exvuy"), ExtResource("11_pkncq"), ExtResource("12_jvy4b"), ExtResource("13_k62k8"), ExtResource("14_dupgm"), ExtResource("15_2j1y8"), ExtResource("16_nvuvq"), ExtResource("17_km4p5")])
+
+[node name="Panel" type="Panel" parent="." unique_id=533370336]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 640.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=91258811]
+layout_mode = 0
+offset_left = 432.0
+offset_top = 32.0
+offset_right = 762.0
+offset_bottom = 90.0
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer" unique_id=1795809405]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_xcaar")
+text = "Complete the mini game!"
+horizontal_alignment = 1
+
+[node name="CompleteButton" type="Button" parent="Panel/VBoxContainer" unique_id=254980561]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_xcaar")
+text = "Complete"
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1137021988]
+
+[node name="DropZonePanel" type="Panel" parent="." unique_id=246787778]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 96.0
+offset_right = 1040.0
+offset_bottom = 544.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_jw1ka")
+
+[node name="FallingContainer" type="Panel" parent="." unique_id=1956536807]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 96.0
+offset_right = 1040.0
+offset_bottom = 544.0
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1543898805]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 64.0
+offset_right = 304.0
+offset_bottom = 87.0
+theme_override_fonts/font = ExtResource("2_xcaar")
+text = "Score: "
